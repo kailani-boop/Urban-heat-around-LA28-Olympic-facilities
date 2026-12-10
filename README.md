@@ -2,7 +2,7 @@
 
 ## About
 
-Los Angeles will host the 2028 Summer Olympic and Paralympic Games (LA28) in July and August, during peak summer heat. Heat is a major concern for athletes, workers, and spectators, and LA28 has pledged to include shade planning and heat mitigation in its preparations for the Games. Additionally, with climate change LA can expect to have warmer temperatures and more frequent heat waves. 
+Los Angeles will host the 2028 Summer Olympic and Paralympic Games (LA28) in July and August, during peak summer heat. Heat is a major concern for athletes, workers, and spectators, and LA28 has pledged to include shade planning and heat mitigation in its preparations for the Games. Additionally, with climate change, LA can expect to have warmer temperatures and more frequent heat waves. 
 
 This repository contains a geospatial analysis, completed for EDS 220: Working with Environmental Datasets at the UCSB Bren School of Environmental Science & Management, that uses Landsat surface temperature data from August 21, 2026 to ask: which LA28 competition facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much?
 
@@ -18,7 +18,7 @@ Surface temperature is not air temperature: it shows where the built environment
 ## Repository Structure
 
 ```
-REPO-NAME
+Urban-heat-around-LA28-Olympic-facilities
 │   README.md                        # Overview of the repository
 │   .gitignore
 │
